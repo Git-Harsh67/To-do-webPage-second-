@@ -1,0 +1,54 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #697565d2;
+}
+
+#container{
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+#input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:  #3C3D37;
+    /* border: 1px solid blue ; */
+    border-radius: 20px 20px 0px 0px;
+    height: 285px;
+    width: 700px;
+
+}
+.input-group{
+    width: 405px;
+}
+.table-responsive {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.table{
+    text-align: center;
+    width: 700px;
+}
+.srNumber{
+    width: 80px;
+}
+.footOfTable{
+
+background-color: #3C3D37;
+border-radius: 0px 0px 20px 20px;
+height: 35px;
+width: 700px;
+
+}
+.delete{
+    height: 30px;
+    padding: 2px 10px;
+}
